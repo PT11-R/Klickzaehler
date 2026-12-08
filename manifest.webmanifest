@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Klickzähler",
+  "short_name": "Zähler",
+  "description": "Ein einfacher Klickzähler für dein iPhone.",
+  "lang": "de-DE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#101827",
+  "background_color": "#101827",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
